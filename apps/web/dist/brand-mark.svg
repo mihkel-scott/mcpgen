@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="MCPGen brand mark">
+  <defs>
+    <linearGradient id="mcpgen-glow" x1="32" x2="224" y1="24" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7dd3fc" />
+      <stop offset="1" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="64" fill="#050816" />
+  <rect x="16" y="16" width="224" height="224" rx="48" fill="none" stroke="#7dd3fc" stroke-opacity="0.22" stroke-width="4" />
+  <path
+    d="M58 188V68h29l41 56 41-56h29v120h-29v-67l-41 53-41-53v67H58Z"
+    fill="#f8fbff"
+  />
+  <path
+    d="M205 66c-28.7 0-52 23.3-52 52v70h27v-70c0-13.8 11.2-25 25-25h5V66h-5Z"
+    fill="url(#mcpgen-glow)"
+  />
+</svg>

@@ -1,0 +1,16 @@
+{
+  "name": "MCPGen",
+  "short_name": "MCPGen",
+  "description": "Generate production-ready MCP servers from OpenAPI and Swagger specs.",
+  "theme_color": "#050816",
+  "background_color": "#050816",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
